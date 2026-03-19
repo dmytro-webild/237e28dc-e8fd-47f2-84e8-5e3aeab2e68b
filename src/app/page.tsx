@@ -147,7 +147,7 @@ export default function LandingPage() {
           tag="By The Numbers"
           tagIcon={TrendingUp}
           tagAnimation="slide-up"
-          textboxLayout="centered"
+          textboxLayout="default"
           useInvertedBackground={false}
           animationType="scale-rotate"
           metrics={[
