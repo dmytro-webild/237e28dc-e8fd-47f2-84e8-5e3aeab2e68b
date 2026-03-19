@@ -127,7 +127,7 @@ export default function LandingPage() {
         <TestimonialCardFifteen
           testimonial="NS Windoors transformed our home with beautiful, high-quality doors and windows. The installation team was professional and punctual. We couldn't be happier with the final result!"
           rating={5}
-          author="Sarah Johnson"
+          author="Dilip Kumar "
           avatars={[
             { src: "http://img.b2bpic.net/free-photo/cheerful-woman-cooking-man_23-2147766909.jpg", alt: "satisfied customer happy home improvement" },
             { src: "http://img.b2bpic.net/free-photo/cheerful-lady-black-silk-home-suit-sits-carpet-smiles-reads-message-cellphone-attrac_197531-33656.jpg", alt: "satisfied customer smiling portrait" },
